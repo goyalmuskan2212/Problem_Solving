@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2592-maximize-greatness-of-an-array](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/2592-maximize-greatness-of-an-array) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |

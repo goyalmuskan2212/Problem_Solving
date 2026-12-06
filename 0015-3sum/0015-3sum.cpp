@@ -8,11 +8,9 @@ public:
             if(i > 0 && nums[i] == nums[i-1]) continue;
             int j = i+1;
             int k = n-1;
-            while(j < k){
+            while(j<k){
                 int sum = nums[i] + nums[j] + nums[k];
-                if(sum < 0) j++;
-                else if(sum > 0) k--;
-                else{
+                if(sum == 0){
                     vector<int> temp = {nums[i], nums[j], nums[k]};
                     sort(temp.begin(), temp.end());
                     ans.push_back(temp);
@@ -25,6 +23,10 @@ public:
                         k--;
                     }
                 }
+                else if(sum > 0){
+                    k--;
+                }
+                else j++;
             }
         }
         return ans;

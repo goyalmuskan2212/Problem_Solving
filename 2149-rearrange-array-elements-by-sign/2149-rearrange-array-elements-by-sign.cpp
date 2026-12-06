@@ -8,25 +8,14 @@ public:
             if(nums[i] > 0){
                 pos.push_back(nums[i]);
             }
-            else if(nums[i] < 0){
+            else{
                 neg.push_back(nums[i]);
             }
         }
-        vector<int> ans;
-        int i = 0;
-        while(i<min(pos.size(), neg.size())){
-            ans.push_back(pos[i]);
-            ans.push_back(neg[i]);
-            i++;
-        }
-        while(i < pos.size()){
-            ans.push_back(pos[i]);
-            i++;
-        }
-
-        while(i < neg.size()){
-            ans.push_back(neg[i]);
-            i++;
+        vector<int> ans(n, 0);
+        for(int i=0; i<n/2; i++){
+            ans[i*2] = pos[i];
+            ans[i*2 + 1] = neg[i];
         }
         return ans;
     }

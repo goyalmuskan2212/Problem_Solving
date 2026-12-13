@@ -402,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1143-longest-common-subsequence](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/1927-sum-game) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/goyalmuskan2212/Problem_Solving/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
